@@ -652,6 +652,22 @@
     });
   });
 
+  const mobileProjectMq = window.matchMedia('(max-width: 991.98px)');
+
+  $$('article.project[data-project]').forEach((projectEl) => {
+    const bodyEl = $('.project__body', projectEl);
+    const projectId = projectEl.getAttribute('data-project');
+    if (!bodyEl || !projectId) return;
+
+    bodyEl.addEventListener('click', (e) => {
+      if (!mobileProjectMq.matches) return;
+      if (e.target.closest('a, button, input, textarea, [data-open-case]')) return;
+      if (window.getSelection && window.getSelection().toString()) return;
+      const fallbackTrigger = $('.btn-text[data-open-case]', projectEl) || bodyEl;
+      openCaseDialog(projectId, fallbackTrigger);
+    });
+  });
+
   if (caseDialog) {
     const onDialogClose = () => {
       document.body.classList.remove('is-modal-open');

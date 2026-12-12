@@ -3674,6 +3674,11 @@ button.chip.tech-tag.is-active {
     flex-direction: column;
   }
 
+  .project[data-project] .project__body {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
   .project:not(.project--wide) .project__body {
     display: flex;
     flex-direction: column;
