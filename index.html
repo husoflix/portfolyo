@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="tr" class="no-js">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hüseyin Yiğit Yeşil — Yazılım Mühendisi</title>
+  <meta name="description"
+    content="Hüseyin Yiğit Yeşil; JavaScript, Node.js ve SQL ile özel ders, araç kiralama, kafe menüsü ve randevu yönetimi gibi gerçek kullanıma yönelik web uygulamaları ve yönetim sistemleri geliştiren bir yazılım mühendisidir.">
+  <meta name="author" content="Hüseyin Yiğit Yeşil">
+  <meta name="keywords"
+    content="Hüseyin Yiğit Yeşil, yazılım mühendisi, web geliştirici, JavaScript, Node.js, SQL, SQLite, yönetim sistemleri, KKTC, Aydın">
+  <meta name="theme-color" content="#0B0D10">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / sosyal medya önizlemesi -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hüseyin Yiğit Yeşil — Yazılım Mühendisi">
+  <meta property="og:description"
+    content="Gerçek kullanım için geliştirilen web uygulamaları ve yönetim sistemleri: özel ders, araç kiralama, kafe menüleri, randevular.">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="tr_TR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/unbounded-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script>
+    document.documentElement.classList.replace('no-js', 'js');
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    var navEntry = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    if (navEntry && navEntry.type === 'reload' && location.hash) {
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+    if (!location.hash) window.scrollTo(0, 0);
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Hüseyin Yiğit Yeşil",
+    "jobTitle": "Yazılım Mühendisi",
+    "email": "mailto:hsynyesil09@gmail.com",
+    "address": [
+      { "@type": "PostalAddress", "addressLocality": "Aydın", "addressCountry": "TR" },
+      { "@type": "PostalAddress", "addressRegion": "KKTC" }
+    ],
+    "sameAs": ["https://github.com/husoflix"],
+    "knowsAbout": ["JavaScript", "Node.js", "SQL", "SQLite", "C", "C++", "HTML", "CSS", "Bootstrap", "İlişkisel veritabanı tasarımı"]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- SVG icon sprite -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-github" viewBox="0 0 16 16">
+      <path fill="currentColor"
+        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z" />
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m3.5 6.5 8.5 6.5 8.5-6.5" />
+      </g>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+        d="M7 17 17 7M8 7h9v9" />
+    </symbol>
+    <symbol id="i-down" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+        d="M12 4v13m0 0-5-5m5 5 5-5M5 20h14" />
+    </symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="8" y="8" width="12" height="12" rx="2" />
+        <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
+      </g>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+        d="m5 12.5 4.5 4.5L19 7.5" />
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" />
+        <circle cx="12" cy="9.5" r="2.5" />
+      </g>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M6 6l12 12M18 6 6 18" />
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M12 5v14M5 12h14" />
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="5" y="11" width="14" height="9" rx="2" />
+        <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+      </g>
+    </symbol>
+    <symbol id="i-send" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+        d="M4 12 20 4l-6 16-3-7-7-1z" />
+    </symbol>
+    <symbol id="i-up" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+        d="M12 19V5m0 0-6 6m6-6 6 6" />
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <!-- Yükleme ekranı -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <svg class="loader__mark" viewBox="0 0 88 64" aria-hidden="true">
+        <path d="M8 14v36M8 32h16M24 14v36" />
+        <path d="M35 14l9 17 9-17M44 31v19" />
+        <path d="M62 14l9 17 9-17M71 31v19" />
+      </svg>
+      <div class="loader__meta">
+        <span class="loader__label">Başlatılıyor</span>
+        <span class="loader__count" id="loader-count">000</span>
+      </div>
+      <div class="loader__bar"><span id="loader-bar"></span></div>
+    </div>
+  </div>
+
+  <!-- Özel imleç (yalnızca işaretçi cihazlarda) -->
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label" id="cursor-label"></span></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+
+  <!-- Üst Menü -->
+  <header class="site-header" id="site-header">
+    <div class="container-xl site-header__inner">
+      <a class="brand" href="#home" aria-label="Hüseyin Yiğit Yeşil — başa dön">
+        <span class="brand__text"><span>Hüseyin Yiğit Yeşil</span><small>Yazılım Mühendisi</small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Ana menü">
+        <ul class="main-nav__list" id="nav-list">
+          <li><a class="main-nav__link" href="#about" data-nav="about">Hakkımda</a></li>
+          <li><a class="main-nav__link" href="#projects" data-nav="projects">Projeler</a></li>
+          <li><a class="main-nav__link" href="#skills" data-nav="skills">Yetenekler</a></li>
+          <li><a class="main-nav__link" href="#contact" data-nav="contact">İletişim</a></li>
+        </ul>
+        <span class="main-nav__indicator" id="nav-indicator" aria-hidden="true"></span>
+      </nav>
+
+      <!-- <a class="btn-ghost btn-ghost--sm header-cv" href="assets/docs/Huseyin_Yigit_Yesil_CV.pdf"
+        download="Huseyin_Yigit_Yesil_CV.pdf">
+        <svg class="icon" aria-hidden="true">
+          <use href="#i-down" />
+        </svg><span>CV</span>
+      </a> -->
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="visually-hidden">Menüyü aç</span>
+        <span class="menu-toggle__line"></span><span class="menu-toggle__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobil menü -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="mobile-menu__nav" aria-label="Mobil menü">
+      <ol>
+        <li><a href="#about">Hakkımda</a></li>
+        <li><a href="#projects">Projeler</a></li>
+        <li><a href="#skills">Yetenekler</a></li>
+        <li><a href="#contact">İletişim</a></li>
+      </ol>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="mailto:hsynyesil09@gmail.com">hsynyesil09@gmail.com</a>
+      <div class="mobile-menu__links">
+        <a href="https://github.com/husoflix" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="grid-layer">
+          <div class="grid-drift">
+            <div class="grid-cells" id="grid-cells"></div>
+          </div>
+        </div>
+        <div class="grid-layer grid-layer--lit" id="grid-lit">
+          <div class="grid-drift"></div>
+        </div>
+        <canvas class="hero__canvas" id="hero-canvas"></canvas>
+        <div class="hero__scan"></div>
+      </div>
+
+      <div class="hero__hud" aria-hidden="true">
+        <span class="hud-corner hud-corner--tl"></span><span class="hud-corner hud-corner--tr"></span>
+        <span class="hud-corner hud-corner--bl"></span><span class="hud-corner hud-corner--br"></span>
+        <span class="hud-label hud-label--a">37.84°K 27.84°D — AYDIN</span>
+        <span class="hud-label hud-label--b">35.11°K 32.85°D — KKTC</span>
+        <span class="hud-label hud-label--c" id="hud-clock"></span>
+      </div>
+
+      <div class="container-xl hero__content">
+        <!-- <p class="hero__eyebrow reveal-hero" style="--d: 0">
+          <span class="pulse-dot" aria-hidden="true"></span> Portfolyo — Seçili çalışmalar &amp; sistemler
+        </p> -->
+
+        <h1 class="hero__title" id="hero-title" lang="tr" aria-label="Hüseyin Yiğit Yeşil">
+          <span class="hero__line" aria-hidden="true"><span class="split" data-split>HÜSEYİN</span></span>
+          <span class="hero__line" aria-hidden="true"><span class="split" data-split>YİĞİT</span></span>
+          <span class="hero__line hero__line--accent" aria-hidden="true"><span class="split"
+              data-split>YEŞİL</span><span class="hero__caret"></span></span>
+        </h1>
+
+        <div class="hero__row">
+          <p class="hero__role reveal-hero" style="--d: 6">
+            <span class="hero__role-prefix" aria-hidden="true">&gt;_</span>
+            <span class="hero__role-text" id="role-text" data-text="Yazılım Mühendisi">Yazılım Mühendisi</span>
+          </p>
+          <p class="hero__intro reveal-hero" style="--d: 7">
+            İşlevsellik, kullanılabilirlik ve temiz yazılım geliştirme odağıyla pratik dijital çözümler, etkileşimli web
+            uygulamaları ve yönetim sistemleri geliştiriyorum.
+          </p>
+        </div>
+
+        <div class="hero__actions reveal-hero" style="--d: 8">
+          <a class="btn-primary" href="#projects" data-magnetic>
+            <span>Projeleri Keşfet</span>
+            <svg class="icon" aria-hidden="true">
+              <use href="#i-arrow" />
+            </svg>
+          </a>
+          <div class="hero__links">
+            <a class="icon-link" href="https://github.com/husoflix" target="_blank" rel="noopener noreferrer"
+              aria-label="GitHub profili (yeni sekmede açılır)">
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-github" />
+              </svg><span>GitHub</span>
+            </a>
+            <a class="icon-link" href="#contact" aria-label="İletişim bölümüne git">
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-mail" />
+              </svg><span>E-posta</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__foot reveal-hero" style="--d: 9">
+        <div class="container-xl hero__foot-inner">
+          <dl class="hero__stats">
+            <div>
+              <dt>Konum</dt>
+              <dd>Aydın, TR <span class="sep">/</span> KKTC</dd>
+            </div>
+            <div>
+              <dt>Odak</dt>
+              <dd>Web uygulamaları &amp; yönetim sistemleri</dd>
+            </div>
+            <div>
+              <dt>Yayında</dt>
+              <dd><span class="mono-num">04</span> canlı web sitesi &amp; uygulama</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HAKKIMDA ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container-xl">
+        <header class="section-head reveal">
+          <span class="section-head__kicker">Hakkımda</span>
+          <span class="section-head__rule" aria-hidden="true"></span>
+          <span class="section-head__meta" aria-hidden="true">// kısaca ben</span>
+        </header>
+
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5">
+            <h2 class="about__statement reveal" id="about-title">
+              Yazılımı kullanacak kişinin işini kolaylaştırmaya odaklanıyorum: <em>özel ders veren bir hoca, bir araç
+                kiralama ofisi ya da bir kafe.</em>
+            </h2>
+            <div class="about__facts reveal">
+              <div class="fact"><span class="fact__k">Yaşadığım yer</span><span class="fact__v">Aydın, Türkiye
+                  <br>KKTC</span></div>
+              <div class="fact"><span class="fact__k">Üzerinde çalıştıklarım</span><span class="fact__v">Makas ve Kasa
+                  <br>Roll and Rice</span></div>
+              <!--<div class="fact"><span class="fact__k">Kullandıklarım</span><span class="fact__v">JavaScript · Node.js ·
+                  SQL <br>C · C++</span></div> -->
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="about__copy reveal">
+              <p class="lead-text">Günlük hayatta gerçekten işe yarayan, karmaşık olmayan yazılımlar yazmayı seviyorum.
+              </p>
+              <p>Benim için iyi bir yazılım sadece çalışan bir kod değil; dağınık işleri tek yerde toplayıp gerçekten iş
+                kolaylaştıran bir çözüm. Özel Ders Defteri, Kirada ve Fay Party House da bir hocanın ders/ödeme takibi,
+                bir rent a car ofisinin kilometre hesabı ve bir kafenin menü yönetimi gibi gerçek ihtiyaçlardan doğdu.
+              </p>
+              <p>Ön yüzde HTML, CSS, Bootstrap ve JavaScript; arka planda Node.js, Express ve SQLite kullanıyorum. C ve
+                C++ temellerim sayesinde kullanıcı girişi, yetkilendirme ve veritabanı yapısını sağlam kurmaya özen
+                gösteriyorum; bir fikri kullanılabilir gerçek bir ürüne dönüştürmek bu işin en keyifli tarafı.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJELER ============ -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container-xl">
+        <header class="section-head reveal">
+          <span class="section-head__kicker">Projeler</span>
+          <span class="section-head__rule" aria-hidden="true"></span>
+          <span class="section-head__meta" aria-hidden="true">// 07 proje</span>
+        </header>
+
+        <div class="row g-4 align-items-end projects__intro">
+          <div class="col-lg-7">
+            <h2 class="section-title reveal" id="projects-title">Yayında olan, geliştirilen ve yolda olan yazılımlar.
+            </h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="section-sub reveal">Üçü web üzerinde yayında, biri bir araç kiralama işletmesi tarafından özel
+              olarak kullanılıyor, ikisi şu anda geliştirme aşamasında ve biri de ilişkisel veritabanı projesi. Tam
+              döküm için herhangi bir kaydı açabilirsiniz.</p>
+          </div>
+        </div>
+
+        <!-- Proje dizini -->
+        <nav class="project-index reveal" aria-label="Proje dizini">
+          <ol>
+            <li><a href="#project-fay"><span class="pi-num">01</span><span class="pi-name">Fay Party House</span><span
+                  class="pi-type">Kafe sitesi &amp; yönetim paneli</span><span
+                  class="status status--live">Yayında</span></a></li>
+            <li><a href="#project-lefke"><span class="pi-num">02</span><span class="pi-name">Lefke Dernek</span><span
+                  class="pi-type">Dernek web sitesi</span><span class="status status--live">Yayında</span></a></li>
+            <li><a href="#project-odd"><span class="pi-num">03</span><span class="pi-name">Özel Ders Defteri</span><span
+                  class="pi-type">Özel ders yönetimi</span><span class="status status--live">Yayında</span></a></li>
+            <li><a href="#project-kirada"><span class="pi-num">04</span><span class="pi-name">Kirada</span><span
+                  class="pi-type">Filo &amp; kiralama platformu</span><span
+                  class="status status--private">Özel</span></a></li>
+            <li><a href="#project-makas"><span class="pi-num">05</span><span class="pi-name">Makas ve Kasa</span><span
+                  class="pi-type">Berber randevu sistemi</span><span
+                  class="status status--progress">Geliştiriliyor</span></a></li>
+            <li><a href="#project-roll"><span class="pi-num">06</span><span class="pi-name">Roll and Rice</span><span
+                  class="pi-type">Suşi hazırlama oyunu</span><span
+                  class="status status--progress">Geliştiriliyor</span></a></li>
+            <li><a href="#project-hotel"><span class="pi-num">07</span><span class="pi-name">Hotel Reservation
+                  DB</span><span class="pi-type">İlişkisel veritabanı</span><span
+                  class="status status--repo">Depo</span></a></li>
+          </ol>
+        </nav>
+
+        <div class="focus-bar" id="focus-bar" role="status" aria-live="polite" hidden>
+          <span class="focus-bar__label">Vurgulanan: <strong id="focus-name">—</strong> <span class="focus-bar__count"
+              id="focus-count"></span></span>
+          <button type="button" class="focus-bar__clear" id="focus-clear"><svg class="icon" aria-hidden="true">
+              <use href="#i-close" />
+            </svg><span>Temizle</span></button>
+        </div>
+
+        <div class="project-list">
+
+          <!-- 01 + 02 — Fay Party House / Lefke Dernek -->
+          <div class="row g-4 g-xl-5 project-pair">
+            <div class="col-lg-6">
+              <article class="project project--stack" id="project-fay" data-project="fay"
+                data-tags="javascript nodejs express sqlite rest auth bootstrap html css" aria-labelledby="fay-title">
+                <button type="button" class="preview pv-fay" data-open-case="fay" data-cursor="Aç"
+                  aria-label="Fay Party House proje detaylarını aç">
+                  <span class="device device--wide">
+                    <span class="device__bar"><span class="device__dots"><i></i><i></i><i></i></span><span
+                        class="device__url">faypartyhouse.com</span></span>
+                    <span class="shot-swap">
+                      <img src="assets/img/projects/fay-home.jpg" width="1200" height="750" alt="" decoding="async">
+                      <img src="assets/img/projects/fay-menu.jpg" width="1200" height="750" alt="" loading="lazy"
+                        decoding="async">
+                    </span>
+                  </span>
+                  <span class="phone">
+                    <img src="assets/img/projects/fay-mobile.jpg" width="390" height="844" alt="" decoding="async">
+                  </span>
+                  <span class="api-card" aria-hidden="true">
+                    <span><em>GET</em>/api/categories<b>200</b></span>
+                    <span><em>GET</em>/api/products<b>200</b></span>
+                    <span><em>POST</em>/api/upload<b>201</b></span>
+                  </span>
+                  <span class="preview__caption">Canlı site · menüyü görmek için üzerine gelin</span>
+                </button>
+                <div class="project__body">
+                  <div class="project__meta">
+                    <span class="project__num">01</span>
+                    <span class="status status--live">Yayında</span>
+                    <span class="project__kind">Web sitesi &amp; yönetim paneli</span>
+                  </div>
+                  <h3 class="project__title" id="fay-title">Fay Party House<small>Kafe Web Sitesi &amp; Yönetim
+                      Paneli</small></h3>
+                  <p class="project__desc">Pasta, tatlı ve kahve sunan bir kafenin web sitesi bir ekip arkadaşıyla
+                    birlikte geliştirilip yayına alındı. Misafirlerin kategorilere göre gezebildiği dijital menü ile
+                    işletmenin ürünleri, fiyatları ve fotoğrafları kendi başına güncelleyebildiği yönetim panelini
+                    içerir.</p>
+                  <ul class="feature-list feature-list--inline">
+                    <li>Dijital menü</li>
+                    <li>Yönetim paneli</li>
+                    <li>Arka uç (Backend)</li>
+                    <li>API uç noktaları</li>
+                    <li>Dosya yükleme</li>
+                    <li>Veritabanı işlemleri</li>
+                  </ul>
+                  <ul class="stack-list" aria-label="Teknolojiler">
+                    <li><span class="chip">Node.js</span></li>
+                    <li><span class="chip">Express</span></li>
+                    <li><span class="chip">SQLite</span></li>
+                    <li><span class="chip">REST API</span></li>
+                    <li><span class="chip">Bootstrap 5</span></li>
+                  </ul>
+                  <div class="project__actions">
+                    <a class="btn-primary btn-primary--sm" href="https://faypartyhouse.com" target="_blank"
+                      rel="noopener noreferrer"><span>Canlı Demo</span><svg class="icon" aria-hidden="true">
+                        <use href="#i-arrow" />
+                      </svg></a>
+                    <button type="button" class="btn-text" data-open-case="fay"><svg class="icon" aria-hidden="true">
+                        <use href="#i-plus" />
+                      </svg><span>Detaylar</span></button>
+                  </div>
+                </div>
+                <template class="case-template">
+                  <p class="case__lead">Pasta, tatlı ve kahve sunan Fay Party House için bir ekip arkadaşıyla birlikte
+                    geliştirilip yayına alınmış web sitesi. Misafirler hızlı ve mobil uyumlu bir dijital menü
+                    kullanırken, işletme korumalı yönetim panelinden menüyü güncel tutar.</p>
+                  <h4>Neler yapıyor?</h4>
+                  <ul class="case__list">
+                    <li><b>Dijital menü</b> — kategorilere ayrılmış, fotoğraflı ve fiyatlı ürünlerin her cihazda kolayca
+                      incelenmesi.</li>
+                    <li><b>Yönetim paneli</b> — kategori, ürün ve site içeriklerinin giriş korumalı olarak yönetilmesi.
+                    </li>
+                    <li><b>API uç noktaları</b> — kimlik doğrulama, kategori ve ürün rotaları web sitesini sunucuya
+                      bağlar.</li>
+                    <li><b>Dosya yükleme</b> — ürün görselleri panel üzerinden yüklenir ve sunucuda saklanır.</li>
+                    <li><b>Veritabanı işlemleri</b> — menü verileri SQLite üzerinden eklenir, güncellenir ve silinir.
+                    </li>
+                  </ul>
+                  <h4>Nasıl geliştirildi?</h4>
+                  <p>Node.js ve Express ile birlikte Node'un yerleşik SQLite modülü, görsel yüklemeleri için Multer ve
+                    Bootstrap 5 / JavaScript ön yüz kullanıldı. Arka uç mantığı, API uç noktaları, dosya yükleme ve
+                    veritabanı işlemlerine katkı sağladım.</p>
+                </template>
+              </article>
+            </div>
+
+            <div class="col-lg-6">
+              <article class="project project--stack" id="project-lefke" data-project="lefke"
+                data-tags="html css bootstrap javascript" aria-labelledby="lefke-title">
+                <button type="button" class="preview pv-lefke" data-open-case="lefke" data-cursor="Aç"
+                  aria-label="Lefke Dernek proje detaylarını aç">
+                  <span class="device device--wide">
+                    <span class="device__bar"><span class="device__dots"><i></i><i></i><i></i></span><span
+                        class="device__url">lefkedernek.com</span></span>
+                    <span class="shot-swap">
+                      <img src="assets/img/projects/lefke-home.jpg" width="1200" height="750" alt="" decoding="async">
+                      <img src="assets/img/projects/lefke-menu.jpg" width="1200" height="750" alt="" loading="lazy"
+                        decoding="async">
+                    </span>
+                  </span>
+                  <span class="phone">
+                    <img src="assets/img/projects/lefke-mobile.jpg" width="390" height="844" alt="" decoding="async">
+                  </span>
+                  <span class="preview__caption">Canlı site</span>
+                </button>
+                <div class="project__body">
+                  <div class="project__meta">
+                    <span class="project__num">02</span>
+                    <span class="status status--live">Yayında</span>
+                    <span class="project__kind">Dernek web sitesi</span>
+                  </div>
+                  <h3 class="project__title" id="lefke-title">Lefke Emekli Polisler Derneği<small>Resmi Dernek Web
+                      Sitesi</small></h3>
+                  <p class="project__desc">KKTC'deki bir derneğin resmi web sitesi bir ekip arkadaşıyla
+                    birlikte geliştirilip yayına alındı. Temiz ve duyarlı (responsive) tasarım; derneği, lokal menüsünü,
+                    galeriyi ve iletişim bilgilerini masaüstü ile mobilde aynı netlikte sunar.</p>
+                  <ul class="stack-list" aria-label="Teknolojiler">
+                    <li><span class="chip">HTML</span></li>
+                    <li><span class="chip">CSS</span></li>
+                    <li><span class="chip">Bootstrap 5</span></li>
+                    <li><span class="chip">JavaScript</span></li>
+                  </ul>
+                  <div class="project__actions">
+                    <a class="btn-primary btn-primary--sm" href="https://lefkedernek.com" target="_blank"
+                      rel="noopener noreferrer"><span>Canlı Demo</span><svg class="icon" aria-hidden="true">
+                        <use href="#i-arrow" />
+                      </svg></a>
+                    <button type="button" class="btn-text" data-open-case="lefke"><svg class="icon" aria-hidden="true">
+                        <use href="#i-plus" />
+                      </svg><span>Detaylar</span></button>
+                  </div>
+                </div>
+                <template class="case-template">
+                  <p class="case__lead">KKTC'de sahil lokali bulunan Lefke Emekli Polisler
+                    Derneği'nin resmi web sitesi. Bir ekip arkadaşıyla birlikte geliştirilip yayına alındı.</p>
+                  <h4>Neler yapıyor?</h4>
+                  <ul class="case__list">
+                    <li><b>Net yapı</b> — Hakkımızda, Menü, Galeri ve İletişim bölümleriyle sade gezinme deneyimi.</li>
+                    <li><b>Duyarlı (Responsive) düzen</b> — masaüstü, tablet ve mobil ekranlarda tutarlı görünüm.</li>
+                    <li><b>Doğrudan aksiyonlar</b> — ziyaretçiler menüyü inceleyebilir ve masa rezervasyonu için lokale
+                      ulaşabilir.</li>
+                  </ul>
+                  <h4>Nasıl geliştirildi?</h4>
+                  <p>Bootstrap 5 ızgara yapısı üzerine HTML, CSS ve JavaScript ile ilk tasarımdan yayına kadar iş
+                    birliği içinde geliştirildi.</p>
+                </template>
+              </article>
+            </div>
+          </div>
+
+          <!-- 03 — Özel Ders Defteri -->
+          <article class="project project--feature" id="project-odd" data-project="odd"
+            data-tags="javascript nodejs express sqlite sql relational auth rbac render html css rest"
+            aria-labelledby="odd-title">
+            <div class="row g-4 g-xl-5 align-items-center">
+              <div class="col-lg-5 order-2 order-lg-1">
+                <div class="project__body">
+                  <div class="project__meta">
+                    <span class="project__num">03</span>
+                    <span class="status status--live">Yayında</span>
+                    <span class="project__kind">Yönetim sistemi</span>
+                  </div>
+                  <h3 class="project__title" id="odd-title">Özel Ders Defteri<small>Özel Ders Yönetim Sistemi</small>
+                  </h3>
+                  <p class="project__desc">Özel ders veren eğitmenlere öğrencilerini, ders programlarını ve genellikle
+                    defterlerde kaybolan finansal takibi tek bir yerde sunan web uygulaması. Her ders ödendi, kısmi
+                    ödendi veya ödenmedi olarak işaretlenebilir; böylece kimin ne kadar borcu olduğu net biçimde
+                    görülür.</p>
+                  <ul class="feature-list">
+                    <li>Öğrenci yönetimi</li>
+                    <li>Ders planlama</li>
+                    <li>Finansal takip</li>
+                    <li>Ödeme geçmişi</li>
+                    <li>Kalan bakiyeler</li>
+                    <li>Kısmi ödemeler</li>
+                    <li>Kimlik doğrulama</li>
+                    <li>Rol tabanlı erişim kontrolü</li>
+                  </ul>
+                  <ul class="stack-list" aria-label="Teknolojiler">
+                    <li><span class="chip">JavaScript</span></li>
+                    <li><span class="chip">Node.js</span></li>
+                    <li><span class="chip">Express</span></li>
+                    <li><span class="chip">SQLite · libSQL</span></li>
+                    <!--  <li><span class="chip">JWT · bcrypt</span></li> -->
+                    <li><span class="chip">Render</span></li>
+                  </ul>
+                  <div class="project__actions">
+                    <a class="btn-primary btn-primary--sm" href="https://ozel-ders-defteri.onrender.com" target="_blank"
+                      rel="noopener noreferrer">
+                      <span>Canlı Demo</span><svg class="icon" aria-hidden="true">
+                        <use href="#i-arrow" />
+                      </svg>
+                    </a>
+                    <button type="button" class="btn-text" data-open-case="odd"><svg class="icon" aria-hidden="true">
+                        <use href="#i-plus" />
+                      </svg><span>Proje detayları</span></button>
+                  </div>
+                  <p class="project__note">Render ücretsiz katmanında barındırılıyor — sunucu uyanırken ilk yükleme
+                    birkaç saniye sürebilir.</p>
+                </div>
+              </div>
+
+              <div class="col-lg-7 order-1 order-lg-2">
+                <button type="button" class="preview pv-odd" data-open-case="odd" data-cursor="Aç"
+                  aria-label="Özel Ders Defteri proje detaylarını aç">
+                  <span class="device device--wide">
+                    <span class="device__bar"><span class="device__dots"><i></i><i></i><i></i></span><span
+                        class="device__url">ozel-ders-defteri.onrender.com</span></span>
+                    <span class="shot-swap">
+                      <img src="assets/img/projects/odd-home.jpg" width="1200" height="750" alt="" decoding="async">
+                      <img src="assets/img/projects/odd-student.jpg" width="1200" height="750" alt="" loading="lazy"
+                        decoding="async">
+                    </span>
+                  </span>
+                  <span class="phone">
+                    <img src="assets/img/projects/odd-mobile.jpg" width="390" height="844" alt="" decoding="async">
+                  </span>
+                  <span class="preview__caption">Canlı uygulama · detay için üzerine gelin</span>
+                </button>
+              </div>
+            </div>
+
+            <template class="case-template">
+              <p class="case__lead">Özel Ders Defteri, birçok özel ders öğretmeninin kullandığı dağınık elektronik tablo
+                ve defter düzeninin yerini alır. Eğitmen kayıt olur, saatlik ücreti ve mevcut konusuyla birlikte
+                öğrencilerini ekler, her dersi işler ve ödemeleri takip eder.</p>
+              <h4>Neler yapıyor?</h4>
+              <ul class="case__list">
+                <li><b>Öğrenci kayıtları</b> — ad, ders alanı, saatlik ücret ve o an işlenen konu bilgisi.</li>
+                <li><b>Ders günlüğü &amp; program</b> — her ders için tarih, süre, konu ve ödev takibi.</li>
+                <li><b>Finansal takip</b> — öğrenci bazlı ödeme geçmişi, kalan bakiyeler ve kısmi ödemeler sayesinde
+                  gelir kontrolü.</li>
+                <li><b>Kimlik doğrulama</b> — hash'lenmiş şifreler ve token tabanlı oturumlarla kayıt ve giriş.</li>
+                <li><b>Erişim kontrolü</b> — her istek sunucu tarafında doğrulanır; her eğitmen yalnızca kendi
+                  öğrencilerini ve derslerini görür.</li>
+              </ul>
+              <h4>Nasıl geliştirildi?</h4>
+              <p>libSQL üzerinden SQLite ile desteklenen Node.js / Express REST API ve ilişkisel şema (users → students
+                → lessons, zincirleme silme, indekslenmiş yabancı anahtarlar). Ön yüz saf JavaScript, HTML ve CSS ile
+                yazıldı. Şifreler bcrypt ile hash'lenir ve oturumlar JSON Web Token kullanır. Render üzerinde yayında.
+              </p>
+            </template>
+          </article>
+
+          <!-- 04 — Kirada -->
+          <article class="project project--feature project--reverse" id="project-kirada" data-project="kirada"
+            data-tags="javascript nodejs express sqlite rbac html css rest" aria-labelledby="kirada-title">
+            <div class="row g-4 g-xl-5 align-items-center">
+              <div class="col-lg-7">
+                <button type="button" class="preview pv-kirada" data-open-case="kirada" data-cursor="Aç"
+                  aria-label="Kirada proje detaylarını aç">
+                  <span class="device device--wide">
+                    <span class="device__bar"><span class="device__dots"><i></i><i></i><i></i></span><span
+                        class="device__url" aria-hidden="true">&nbsp;</span></span>
+                    <span class="shot-swap">
+                      <img src="assets/img/projects/kirada-home.jpg" width="1200" height="750" alt="" loading="lazy"
+                        decoding="async">
+                      <img src="assets/img/projects/kirada-revenue.jpg" width="1200" height="750" alt="" loading="lazy"
+                        decoding="async">
+                    </span>
+                  </span>
+                  <span class="phone">
+                    <img src="assets/img/projects/kirada-mobile.jpg" width="390" height="844" alt="" loading="lazy"
+                      decoding="async">
+                  </span>
+                  <span class="preview__caption">Uygulama ekranı · bilanço için üzerine gelin</span>
+                </button>
+              </div>
+              <div class="col-lg-5">
+                <div class="project__body">
+                  <div class="project__meta">
+                    <span class="project__num">04</span>
+                    <span class="status status--private">Özel uygulama</span>
+                    <span class="project__kind">Filo platformu</span>
+                  </div>
+                  <h3 class="project__title" id="kirada-title">Kirada<small>Araç Kiralama Yönetim Platformu</small></h3>
+                  <p class="project__desc">Oto kiralama şirketleri için filoyu, aktif kiralamaları ve finansal kayıtları
+                    tek sistemde birleştiren yönetim platformu. Bankoda tartışmaya yol açan hesapları kira bedelleri,
+                    süre uzatmaları ve kilometre aşım ücretlerini otomatik hesaplar; gelir ve giderleri yan yana
+                    tutar.</p>
+                  <ul class="feature-list">
+                    <li>Araç yönetimi</li>
+                    <li>Kira bedeli hesaplama</li>
+                    <li>Gider takibi</li>
+                    <li>Kilometre aşım ücretleri</li>
+                    <li>Rol tabanlı erişim kontrolü</li>
+                    <li>Geciken teslim uyarıları</li>
+                  </ul>
+                  <ul class="stack-list" aria-label="Teknolojiler">
+                    <li><span class="chip">JavaScript</span></li>
+                    <li><span class="chip">Node.js</span></li>
+                    <li><span class="chip">Express</span></li>
+                    <li><span class="chip">SQLite · libSQL</span></li>
+                  </ul>
+                  <div class="project__actions">
+                    <span class="private-note"><svg class="icon" aria-hidden="true">
+                        <use href="#i-lock" />
+                      </svg>Bir kiralama işletmesi tarafından özel kullanılıyor — herkese açık demo yok</span>
+                    <button type="button" class="btn-text" data-open-case="kirada"><svg class="icon" aria-hidden="true">
+                        <use href="#i-plus" />
+                      </svg><span>Proje detayları</span></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <template class="case-template">
+              <p class="case__lead">Kirada, bir araç kiralama ofisinin günlük operasyonu için geliştirilmiş web tabanlı
+                bir platformdur: hangi aracın kimde olduğunu, ne zamana kadar kiralandığını ve teslimde ne kadar ödeme
+                alınacağını takip eder.</p>
+              <h4>Neler yapıyor?</h4>
+              <ul class="case__list">
+                <li><b>Filo &amp; kiralamalar</b> — araç kayıtları, aktif kiralamalar, müşteri ve teslim alış kilometre
+                  bilgileri ile kiralama notları.</li>
+                <li><b>Kira bedeli hesaplama</b> — günlük ücret × gün sayısı üzerinden otomatik hesaplama; kiralama
+                  uzatıldığında ek günleri ve alınacak farkı gösterir.</li>
+                <li><b>Kilometre aşım yönetimi</b> — kilometre hakkı kiralama süresine göre ölçeklenir; dönüş
+                  kilometresi limiti aştığında sistem kilometre başına aşım bedelini hesaplar.</li>
+                <li><b>Gider takibi</b> — bir tarafta kiralama gelirlerini, diğer tarafta şirket ve araç giderlerini
+                  gösteren aylık görünüm.</li>
+                <li><b>Rol tabanlı erişim kontrolü</b> — operatörler kiralama, teslim alma ve gider işlemlerini yürütür;
+                  araç ekleme veya geçmiş kayıtları düzeltme gibi yönetici işlemleri admin rolü arkasındadır.</li>
+                <li><b>Teslim hatırlatıcıları</b> — o gün teslim edilmesi gereken veya süresi geçmiş araçlar uygulama
+                  açıldığında işaretlenir.</li>
+              </ul>
+              <h4>Nasıl geliştirildi?</h4>
+              <p>Sunucuda Node.js ve Express, veri kalıcılığı için libSQL üzerinden SQLite ve ön yüzde JavaScript, HTML
+                ve CSS kullanıldı.</p>
+              <p class="case__muted">Bu uygulama özel olarak kullanıldığı için herkese açık bir demosu bulunmamaktadır.
+              </p>
+            </template>
+          </article>
+
+          <!-- 05 + 06 — Makas ve Kasa / Roll and Rice -->
+          <div class="row g-4 g-xl-5 project-pair project-pair--alt">
+            <div class="col-lg-6">
+              <article class="project project--stack" id="project-makas" data-project="makas" data-tags=""
+                aria-labelledby="makas-title">
+                <button type="button" class="preview pv-makas" data-open-case="makas" data-cursor="Aç"
+                  aria-label="Makas ve Kasa proje detaylarını aç">
+                  <span class="mk-pole" aria-hidden="true"></span>
+                  <span class="mk-app">
+                    <span class="mk-head"><b>Bugün</b><span class="mk-days"><i>P</i><i
+                          class="is-on">S</i><i>Ç</i><i>P</i><i>C</i><i>C</i></span></span>
+                    <span class="mk-grid">
+                      <span class="mk-times"><i>09:00</i><i>10:00</i><i>11:00</i><i>12:00</i><i>13:00</i></span>
+                      <span class="mk-col">
+                        <span class="mk-col__t">Koltuk 1</span>
+                        <span class="mk-appt" style="--top:0;--h:1"><b>Saç kesimi</b>Mert · 09:00</span>
+                        <span class="mk-appt mk-appt--alt" style="--top:1.5;--h:1"><b>Sakal tıraşı</b>Emre ·
+                          10:30</span>
+                        <span class="mk-appt" style="--top:3;--h:1.5"><b>Saç &amp; sakal</b>Kaan · 12:00</span>
+                      </span>
+                      <span class="mk-col">
+                        <span class="mk-col__t">Koltuk 2</span>
+                        <span class="mk-appt mk-appt--alt" style="--top:.5;--h:1"><b>Saç kesimi</b>Can · 09:30</span>
+                        <span class="mk-appt mk-appt--new" style="--top:2;--h:1"><b>Yeni randevu</b>Ali · 11:00</span>
+                        <span class="mk-slot" style="--top:2;--h:1">Boş saat</span>
+                        <span class="mk-appt" style="--top:3.5;--h:1"><b>Saç kesimi</b>Burak · 12:30</span>
+                      </span>
+                    </span>
+                  </span>
+                  <span class="preview__caption">Konsept önizleme · geliştirme aşamasında</span>
+                </button>
+                <div class="project__body">
+                  <div class="project__meta">
+                    <span class="project__num">05</span>
+                    <span class="status status--progress">Geliştiriliyor</span>
+                    <span class="project__kind">Randevu sistemi</span>
+                  </div>
+                  <h3 class="project__title" id="makas-title">Makas ve Kasa<small>Berber Randevu Yönetim Sistemi</small>
+                  </h3>
+                  <p class="project__desc">Berberler için web tabanlı randevu yönetim sistemi. Amacı basit: telefon ve
+                    defterle randevu tutma düzenini, her koltuğun günlük akışını tek bakışta gösteren ve müşteri
+                    randevularını kolayca organize eden bir takvimle değiştirmek.</p>
+                  <ul class="feature-list feature-list--inline">
+                    <li>Müşteri randevuları</li>
+                    <li>Randevu takvimi</li>
+                    <li>Günlük özet</li>
+                  </ul>
+                  <div class="project__actions">
+                    <span class="private-note private-note--progress"><span class="spin-ring"
+                        aria-hidden="true"></span>Şu an geliştirme aşamasında</span>
+                    <button type="button" class="btn-text" data-open-case="makas"><svg class="icon" aria-hidden="true">
+                        <use href="#i-plus" />
+                      </svg><span>Detaylar</span></button>
+                  </div>
+                </div>
+                <template class="case-template">
+                  <p class="case__lead">Makas ve Kasa, berber salonları için geliştirilmekte olan web tabanlı bir
+                    randevu yönetim sistemidir.</p>
+                  <h4>Ne işe yarar?</h4>
+                  <ul class="case__list">
+                    <li><b>Müşteri randevuları</b> — kimin, ne zaman ve hangi hizmet için geleceğini kaydetme.</li>
+                    <li><b>Randevu takvimi</b> — salonun dolu ve boş saatlerini tek bakışta görebilmesi için günlük
+                      akışı düzenleme.</li>
+                  </ul>
+                  <p class="case__muted">Proje aktif olarak geliştirilmektedir; bu nedenle henüz herkese açık bir demosu
+                    yoktur. Bu sayfadaki önizleme bir ekran görüntüsü değil, tasarım illüstrasyonudur.</p>
+                </template>
+              </article>
+            </div>
+
+            <div class="col-lg-6">
+              <article class="project project--stack" id="project-roll" data-project="roll" data-tags=""
+                aria-labelledby="roll-title">
+                <button type="button" class="preview pv-roll" data-open-case="roll" data-cursor="Oyna"
+                  aria-label="Roll and Rice proje detaylarını aç">
+                  <span class="rr-hud">
+                    <span class="rr-score"><small>Skor</small>1 240</span>
+                    <span class="rr-timer"><i></i></span>
+                    <span class="rr-lives"><i></i><i></i><i class="off"></i></span>
+                  </span>
+                  <span class="rr-board">
+                    <span class="rr-mat"><span class="rr-nori"><span class="rr-rice"></span><span
+                          class="rr-fill rr-fill--tuna"></span><span class="rr-fill rr-fill--avo"></span></span></span>
+                    <span class="rr-plate">
+                      <span class="rr-maki rr-maki--tuna"></span>
+                      <span class="rr-maki rr-maki--avo"></span>
+                      <span class="rr-maki rr-maki--cuc"></span>
+                    </span>
+                  </span>
+                  <span class="rr-tray">
+                    <span class="rr-ing rr-ing--rice"><i></i>Pirinç</span>
+                    <span class="rr-ing rr-ing--nori"><i></i>Nori</span>
+                    <span class="rr-ing rr-ing--tuna"><i></i>Ton Balığı</span>
+                    <span class="rr-ing rr-ing--avo"><i></i>Avokado</span>
+                    <span class="rr-ing rr-ing--cuc"><i></i>Salatalık</span>
+                  </span>
+                  <span class="rr-order"><small>Sipariş 03</small><b>Ton balıklı maki ×2</b><span class="rr-steps"><i
+                        class="ok"></i><i class="ok"></i><i></i></span></span>
+                  <span class="preview__caption">Konsept önizleme · geliştirme aşamasında</span>
+                </button>
+                <div class="project__body">
+                  <div class="project__meta">
+                    <span class="project__num">06</span>
+                    <span class="status status--progress">Geliştiriliyor</span>
+                    <span class="project__kind">Oyun</span>
+                  </div>
+                  <h3 class="project__title" id="roll-title">Roll and Rice<small>Suşi Hazırlama Oyunu</small></h3>
+                  <p class="project__desc">Suşi hazırlama üzerine etkileşimli bir oyun; malzeme seçimi, pirinç ve iç
+                    malzemelerin yerleştirilmesi, sarma ve servis. Odak noktası oynanış akışı, tatmin edici oyuncu
+                    etkileşimi ve her parçayı hazırlamanın temel mekanikleri.</p>
+                  <ul class="feature-list feature-list--inline">
+                    <li>Oynanış mekanikleri</li>
+                    <li>Oyuncu etkileşimi</li>
+                    <li>Suşi hazırlama akışı</li>
+                  </ul>
+                  <div class="project__actions">
+                    <span class="private-note private-note--progress"><span class="spin-ring"
+                        aria-hidden="true"></span>Şu an geliştirme aşamasında</span>
+                    <button type="button" class="btn-text" data-open-case="roll"><svg class="icon" aria-hidden="true">
+                        <use href="#i-plus" />
+                      </svg><span>Detaylar</span></button>
+                  </div>
+                </div>
+                <template class="case-template">
+                  <p class="case__lead">Roll and Rice, şu anda geliştirilmekte olan etkileşimli bir suşi hazırlama
+                    oyunudur.</p>
+                  <h4>Odak noktası</h4>
+                  <ul class="case__list">
+                    <li><b>Oynanış akışı</b> — siparişten hazır tabağa uzanan akıcı bir döngü.</li>
+                    <li><b>Oyuncu etkileşimi</b> — hazırlığın her adımını tepkili ve keyifli hissettirmek.</li>
+                    <li><b>Temel mekanikler</b> — suşi hazırlama adımları: pirinç, nori, iç malzemeler, sarma ve servis.
+                    </li>
+                  </ul>
+                  <p class="case__muted">Henüz herkese açık bir sürümü yoktur. Bu sayfadaki önizleme bir ekran görüntüsü
+                    değil, oyunun temasını yansıtan tasarım illüstrasyonudur.</p>
+                </template>
+              </article>
+            </div>
+          </div>
+
+          <!-- 07 — Hotel reservation database -->
+          <article class="project project--wide" id="project-hotel" data-project="hotel"
+            data-tags="sql sqlite relational github" aria-labelledby="hotel-title">
+            <div class="row g-4 g-xl-5 align-items-center">
+              <div class="col-lg-4 order-2 order-lg-1">
+                <div class="project__body">
+                  <div class="project__meta">
+                    <span class="project__num">07</span>
+                    <span class="status status--repo">Depo</span>
+                    <span class="project__kind">Veritabanı projesi</span>
+                  </div>
+                  <h3 class="project__title" id="hotel-title">Hotel Reservation DB<small>İlişkisel Veritabanı &amp;
+                      SQL</small></h3>
+                  <p class="project__desc">SQLite üzerinde otel rezervasyonları için ilişkisel veritabanı: beş ilişkili
+                    tablo, hatalı veriyi engelleyen kısıtlamalar, başlangıç verisi betikleri ve belirli bir tarih
+                    aralığında hangi odaların boş olduğunu bulan gerçek SQL sorguları. Sorguları çalıştıran küçük, menü
+                    tabanlı bir terminal programı içerir.</p>
+                  <ul class="stack-list" aria-label="Teknolojiler">
+                    <li><span class="chip">SQL</span></li>
+                    <li><span class="chip">SQLite</span></li>
+                    <li><span class="chip">ER modelleme</span></li>
+                    <li><span class="chip">Python (CLI)</span></li>
+                  </ul>
+                  <div class="project__actions">
+                    <a class="btn-ghost btn-ghost--sm" href="https://github.com/husoflix/hotel-management-system"
+                      target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true">
+                        <use href="#i-github" />
+                      </svg><span>GitHub</span></a>
+                    <button type="button" class="btn-text" data-open-case="hotel"><svg class="icon" aria-hidden="true">
+                        <use href="#i-plus" />
+                      </svg><span>Şema detayları</span></button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-8 order-1 order-lg-2">
+                <button type="button" class="preview pv-hotel" data-open-case="hotel" data-cursor="Aç"
+                  aria-label="Hotel Reservation DB şema detaylarını aç">
+                  <span class="er">
+                    <span class="er-mob-head" aria-hidden="true">
+                      <b>hotel_reservations.db</b>
+                      <span>5 Tablo · İlişkisel Şema</span>
+                    </span>
+                    <svg class="er__links" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true">
+                      <path d="M24 17 H38" />
+                      <path d="M62 17 H76" />
+                      <path d="M88 31 V40" />
+                      <path d="M50 31 V40" />
+                    </svg>
+                    <span class="er-table er-table--guests" style="--x:2;--y:4"><b>Guests</b><i
+                        class="pk">guest_id</i><i>first_name</i><i>last_name</i><i>email
+                        <u>UQ</u></i><i>phone</i></span>
+                    <span class="er-table er-table--core" style="--x:38;--y:4"><b>Reservations</b><i
+                        class="pk">reservation_id</i><i class="fk">guest_id</i><i class="fk">room_id</i><i>check_in /
+                        out</i><i>num_guests</i><i>status</i></span>
+                    <span class="er-table er-table--rooms" style="--x:76;--y:4"><b>Rooms</b><i
+                        class="pk">room_id</i><i>room_number
+                        <u>UQ</u></i><i class="fk">room_type_id</i><i>floor</i><i>status</i></span>
+                    <span class="er-table er-table--payments" style="--x:38;--y:66"><b>Payments</b><i
+                        class="pk">payment_id</i><i class="fk">reservation_id</i><i>amount</i><i>method</i></span>
+                    <span class="er-table er-table--types" style="--x:76;--y:66"><b>RoomTypes</b><i
+                        class="pk">room_type_id</i><i>type_name</i><i>price_per_night</i><i>max_occupancy</i></span>
+                    <span class="er-mob-rels" aria-hidden="true">
+                      <span><b>1:N</b> Guests → Reservations</span>
+                      <span><b>1:N</b> Rooms → Reservations</span>
+                      <span><b>1:N</b> RoomTypes → Rooms</span>
+                      <span><b>1:N</b> Reservations → Payments</span>
+                    </span>
+                    <span class="er-sql" aria-hidden="true"><span class="er-mob-sqlhead">availability_check.sql ·
+                        Müsaitlik
+                        sorgusu</span><code><span class="k">SELECT</span> r.room_number, rt.type_name
+<span class="k">FROM</span> Rooms r <span class="k">JOIN</span> RoomTypes rt <span class="k">USING</span> (room_type_id)
+<span class="k">WHERE</span> r.status = <span class="s">'Available'</span>
+  <span class="k">AND</span> rt.max_occupancy &gt;= <span class="p">?</span>
+  <span class="k">AND</span> r.room_id <span class="k">NOT IN</span> (
+    <span class="k">SELECT</span> room_id <span class="k">FROM</span> Reservations
+    <span class="k">WHERE</span> status != <span class="s">'Cancelled'</span>
+      <span class="k">AND</span> check_in_date &lt; <span class="p">?</span> <span class="k">AND</span> check_out_date &gt; <span class="p">?</span>);</code></span>
+                    <span class="er-mob-rules" aria-hidden="true">
+                      <span><b>FK</b> ON UPDATE CASCADE · ON DELETE RESTRICT</span>
+                      <span><b>CHECK</b> check_out &gt; check_in · price &gt; 0 · occupancy &ge; 1</span>
+                    </span>
+                  </span>
+                </button>
+              </div>
+            </div>
+            <template class="case-template">
+              <p class="case__lead">Bir veritabanı projesi: odak noktası son kullanıcı arayüzü değil, ilişkisel tasarım
+                ve SQL sorgularıdır. Depoda şema, başlangıç verileri, ER diyagramı ve sorguları çalıştıran menü tabanlı
+                küçük bir Python terminal programı yer alır.</p>
+              <h4>Şema</h4>
+              <ul class="case__list">
+                <li><b>Guests</b> — benzersiz e-posta adresine sahip misafir bilgileri.</li>
+                <li><b>RoomTypes</b> — oda tipi adı, gecelik fiyat ve maksimum kişi kapasitesi.</li>
+                <li><b>Rooms</b> — oda numarası, kat ve durum bilgisi; bir oda tipine bağlıdır.</li>
+                <li><b>Reservations</b> — giriş/çıkış tarihleri, misafir sayısı, toplam tutar ve durum ile misafiri
+                  odaya bağlar.</li>
+                <li><b>Payments</b> — rezervasyon başına bir veya daha fazla ödeme; tutar, tarih ve ödeme yöntemi
+                  içerir.</li>
+              </ul>
+              <h4>Bütünlük kuralları</h4>
+              <p><code>ON UPDATE CASCADE</code> / <code>ON DELETE RESTRICT</code> ile birincil ve yabancı anahtarlar;
+                ayrıca pozitif fiyat ve tutarlar, en az bir kişilik kapasite, izin verilen durum/ödeme yöntemi değerleri
+                ve çıkış tarihinin girişten sonra olmasını zorunlu kılan <code>CHECK</code> kısıtlamaları.</p>
+              <h4>Sorgular</h4>
+              <ul class="case__list">
+                <li>Rezervasyonları misafir, oda ve oda tipiyle listeleyen çoklu tablo <code>JOIN</code> sorguları ve
+                  ödenen toplamı hesaplayan <code>LEFT JOIN</code> + <code>GROUP BY</code>.</li>
+                <li>Misafir adına göre parametreli <code>LIKE</code> rezervasyon araması.</li>
+                <li>Çakışan ve iptal edilmemiş rezervasyonlara sahip odaları dışlayan, oda kapasitesini gözeten
+                  müsaitlik kontrolü.</li>
+                <li>Misafirler ve rezervasyonlar için parametreli <code>INSERT</code>, <code>UPDATE</code> ve
+                  <code>DELETE</code> ifadeleri.
+                </li>
+              </ul>
+            </template>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ YETENEKLER ============ -->
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="container-xl">
+        <header class="section-head reveal">
+          <span class="section-head__kicker">Teknik yetenekler</span>
+          <span class="section-head__rule" aria-hidden="true"></span>
+          <span class="section-head__meta" aria-hidden="true">// araç seti</span>
+        </header>
+
+        <div class="skills__intro row g-4 align-items-end">
+          <div class="col-lg-7">
+            <h2 class="section-title reveal" id="skills-title">Projelerin arkasındaki teknoloji yığını.</h2>
+          </div>
+          <div class="col-lg-5">
+            <!-- <p class="section-sub reveal">Yüzde çubukları yok — sadece aktif kullandıklarım. <span
+                class="tag-sample">↗</span> işaretli etiketler yukarıdaki projelerde yer alır; kullanıldığı projeleri
+              öne
+              çıkarmak için birine tıklayın.</p> -->
+          </div>
+        </div>
+
+        <div class="skill-bento reveal-stagger">
+          <article class="skill-card skill-card--lang" data-spotlight>
+            <header class="skill-card__head"><span class="skill-card__idx">S/01</span>
+              <h3>Programlama Dilleri</h3><span class="skill-card__count">4</span>
+            </header>
+            <div class="lang-tiles">
+              <span class="lang-tile"><span class="lang-tile__glyph">C</span><span
+                  class="lang-tile__name">C</span></span>
+              <span class="lang-tile"><span class="lang-tile__glyph">C++</span><span
+                  class="lang-tile__name">C++</span></span>
+              <span class="lang-tile"><span class="lang-tile__glyph">JS</span><span
+                  class="lang-tile__name">JavaScript</span></span>
+              <span class="lang-tile"><span class="lang-tile__glyph">SQL</span><span
+                  class="lang-tile__name">SQL</span></span>
+            </div>
+          </article>
+
+          <article class="skill-card skill-card--web" data-spotlight>
+            <header class="skill-card__head"><span class="skill-card__idx">S/02</span>
+              <h3>Web Teknolojileri</h3><span class="skill-card__count">3</span>
+            </header>
+            <div class="web-stack" aria-hidden="true">
+              <span class="web-stack__layer">&lt;html&gt;</span>
+              <span class="web-stack__layer">{ css }</span>
+              <span class="web-stack__layer">.row &gt; .col</span>
+            </div>
+            <ul class="tag-list">
+              <li><span class="tag">HTML</span></li>
+              <li><span class="tag">CSS</span></li>
+              <li><span class="tag">Bootstrap</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--db" data-spotlight>
+            <header class="skill-card__head"><span class="skill-card__idx">S/03</span>
+              <h3>Veritabanları</h3><span class="skill-card__count">4</span>
+            </header>
+            <svg class="db-glyph" viewBox="0 0 220 70" aria-hidden="true">
+              <rect x="2" y="12" width="56" height="46" rx="3" />
+              <path d="M2 26h56" />
+              <rect x="82" y="2" width="56" height="66" rx="3" />
+              <path d="M82 16h56" />
+              <rect x="162" y="12" width="56" height="46" rx="3" />
+              <path d="M162 26h56" />
+              <path class="db-glyph__link" d="M58 35h24M138 35h24" />
+            </svg>
+            <ul class="tag-list">
+              <li><span class="tag">SQLite</span></li>
+              <li><span class="tag">SQL Sorguları</span></li>
+              <li><span class="tag">İlişkisel Veritabanı
+                  Tasarımı</span></li>
+              <li><span class="tag">Veri İşleme</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--tools" data-spotlight>
+            <header class="skill-card__head"><span class="skill-card__idx">S/04</span>
+              <h3>Araçlar &amp; Platformlar</h3><span class="skill-card__count">7</span>
+            </header>
+            <ul class="tag-list tag-list--lg">
+              <li><span class="tag">Git</span></li>
+              <li><span class="tag">GitHub</span></li>
+              <li><span class="tag">Render</span></li>
+              <li><span class="tag">Visual Studio Code</span></li>
+              <li><span class="tag">VirtualBox</span></li>
+              <li><span class="tag">Kali Linux</span></li>
+              <li><span class="tag">Antigravity</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--ai" data-spotlight>
+            <header class="skill-card__head"><span class="skill-card__idx">S/05</span>
+              <h3>Yapay Zeka Araçları</h3><span class="skill-card__count">3</span>
+            </header>
+            <ul class="tag-list">
+              <li><span class="tag">ChatGPT</span></li>
+              <li><span class="tag">Google Gemini</span></li>
+              <li><span class="tag">Claude</span></li>
+            </ul>
+            <p class="skill-card__note">Araştırma, hata ayıklama, kodlama desteği ve daha hızlı çözüm üretmek için
+              kullanılıyor. Son kararlar her zaman bana ait.</p>
+          </article>
+
+          <article class="skill-card skill-card--runtime" data-spotlight>
+            <header class="skill-card__head"><span class="skill-card__idx">S/06</span>
+              <h3>Projelerde yer alan diğerleri</h3><span class="skill-card__count">4</span>
+            </header>
+            <ul class="tag-list">
+              <li><span class="tag">Node.js</span></li>
+              <li><span class="tag">Express</span></li>
+              <li><span class="tag">REST API'leri</span></li>
+              <li><span class="tag">Kimlik Doğrulama</span></li>
+            </ul>
+            <p class="skill-card__note">Yukarıdaki projelerin kaynak kodunda yer alan sunucu tarafı bileşenler.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ İLETİŞİM ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container-xl">
+        <header class="section-head reveal">
+          <span class="section-head__kicker">İletişim</span>
+          <span class="section-head__rule" aria-hidden="true"></span>
+          <span class="section-head__meta" aria-hidden="true">// açık kanal</span>
+        </header>
+
+        <div class="row g-5">
+          <div class="col-lg-6">
+            <h2 class="contact__title reveal" id="contact-title">Aklınızda hayata geçmesi gereken bir proje mi var?
+              <span>Konuşalım.</span>
+            </h2>
+            <p class="section-sub reveal">Bir proje hakkında sorularınız, işletmenizin ihtiyaç duyduğu bir araç fikri ya
+              da uygun olacağımı düşündüğünüz bir pozisyon için bana ulaşabilirsiniz.</p>
+
+            <div class="email-block reveal">
+              <a class="email-block__address" href="mailto:hsynyesil09@gmail.com">hsynyesil09@gmail.com</a>
+              <div class="email-block__actions">
+                <a class="btn-primary" href="mailto:hsynyesil09@gmail.com" data-magnetic><svg class="icon"
+                    aria-hidden="true">
+                    <use href="#i-mail" />
+                  </svg><span>E-posta gönder</span></a>
+                <button type="button" class="btn-ghost" id="copy-email" data-email="hsynyesil09@gmail.com">
+                  <span class="copy-icons" aria-hidden="true"><svg class="icon icon--copy">
+                      <use href="#i-copy" />
+                    </svg><svg class="icon icon--check">
+                      <use href="#i-check" />
+                    </svg></span>
+                  <span class="copy-label">E-postayı kopyala</span>
+                </button>
+              </div>
+            </div>
+
+            <ul class="contact-list reveal">
+              <li>
+                <span class="contact-list__k">GitHub</span>
+                <a href="https://github.com/husoflix" target="_blank" rel="noopener noreferrer">github.com/husoflix<svg
+                    class="icon" aria-hidden="true">
+                    <use href="#i-arrow" />
+                  </svg></a>
+              </li>
+              <li>
+                <span class="contact-list__k">Konum</span>
+                <span><svg class="icon" aria-hidden="true">
+                    <use href="#i-pin" />
+                  </svg>Aydın, Türkiye <span class="sep">/</span> KKTC</span>
+              </li>
+              <li>
+                <span class="contact-list__k">Özgeçmiş</span>
+                <a href="assets/docs/Huseyin_Yigit_Yesil_CV.pdf" target="_blank" rel="noopener noreferrer">CV Görüntüle
+                  (PDF)<svg class="icon" aria-hidden="true">
+                    <use href="#i-arrow" />
+                  </svg></a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-6">
+            <form class="contact-form reveal" id="contact-form" action="https://formsubmit.co/hsynyesil09@gmail.com"
+              method="POST" novalidate>
+              <div class="contact-form__head">
+                <span class="contact-form__title">Yeni mesaj</span>
+                <span class="contact-form__to">alıcı: hsynyesil09@gmail.com</span>
+              </div>
+              <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
+              <div class="field">
+                <label for="cf-name">Adınız</label>
+                <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="80"
+                  placeholder="Adınız soyadınız">
+                <span class="field__error" id="cf-name-error"></span>
+              </div>
+              <div class="field">
+                <label for="cf-email">E-posta</label>
+                <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="120"
+                  placeholder="ornek@eposta.com">
+                <span class="field__error" id="cf-email-error"></span>
+              </div>
+              <div class="field">
+                <label for="cf-message">Mesaj</label>
+                <textarea id="cf-message" name="message" rows="5" required minlength="10" maxlength="3000"
+                  placeholder="Ne geliştirmek veya sormak istersiniz?"></textarea>
+                <span class="field__error" id="cf-message-error"></span>
+              </div>
+              <div class="contact-form__foot">
+                <button type="submit" class="btn-primary"><span>Mesaj gönder</span><svg class="icon" aria-hidden="true">
+                    <use href="#i-send" />
+                  </svg></button>
+                <p class="contact-form__hint">Mesajınız doğrudan e-posta adresime iletilir.</p>
+              </div>
+              <p class="contact-form__status" id="cf-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-xl site-footer__inner">
+      <div class="site-footer__brand">
+        <span>© <span id="year">2026</span> <span>Hüseyin Yiğit Yeşil</span></span>
+      </div>
+      <nav class="site-footer__links" aria-label="Alt bilgi">
+        <a href="https://github.com/husoflix" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:hsynyesil09@gmail.com">E-posta</a>
+        <!-- <a href="assets/docs/Huseyin_Yigit_Yesil_CV.pdf" download="Huseyin_Yigit_Yesil_CV.pdf">CV</a> -->
+      </nav>
+      <a class="to-top" href="#home"><span>Yukarı çık</span><svg class="icon" aria-hidden="true">
+          <use href="#i-up" />
+        </svg></a>
+    </div>
+  </footer>
+
+  <!-- Proje detay penceresi -->
+  <dialog class="case" id="case-dialog" aria-labelledby="case-title">
+    <div class="case__panel">
+      <header class="case__head">
+        <div class="case__meta"><span class="case__num" id="case-num"></span><span id="case-status"></span></div>
+        <button type="button" class="case__close" id="case-close" aria-label="Detayları kapat"><svg class="icon"
+            aria-hidden="true">
+            <use href="#i-close" />
+          </svg></button>
+      </header>
+      <h3 class="case__title" id="case-title"></h3>
+      <p class="case__subtitle" id="case-subtitle"></p>
+      <div class="case__content" id="case-content"></div>
+      <div class="case__stack" id="case-stack"></div>
+      <div class="case__actions" id="case-actions"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
