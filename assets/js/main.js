@@ -430,8 +430,9 @@
   /* ---------- Mobile Menu ---------- */
   const menuToggle = $('#menu-toggle');
   const mobileMenu = $('#mobile-menu');
+  const desktopNavMq = window.matchMedia('(min-width: 992px)');
 
-  function setMenuOpen(open) {
+  function setMenuOpen(open, restoreFocus = true) {
     if (!menuToggle || !mobileMenu) return;
     mobileMenu.hidden = !open;
     menuToggle.classList.toggle('is-open', open);
@@ -439,9 +440,9 @@
     document.body.classList.toggle('is-menu-open', open);
     if (open) {
       const firstLink = $('a', mobileMenu);
-      if (firstLink) firstLink.focus();
-    } else {
-      menuToggle.focus();
+      if (firstLink) firstLink.focus({ preventScroll: true });
+    } else if (restoreFocus) {
+      menuToggle.focus({ preventScroll: true });
     }
   }
 
@@ -451,12 +452,18 @@
     });
 
     $$('a', mobileMenu).forEach((link) => {
-      link.addEventListener('click', () => setMenuOpen(false));
+      link.addEventListener('click', () => setMenuOpen(false, false));
     });
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && !mobileMenu.hidden) {
         setMenuOpen(false);
+      }
+    });
+
+    desktopNavMq.addEventListener?.('change', (e) => {
+      if (e.matches && !mobileMenu.hidden) {
+        setMenuOpen(false, false);
       }
     });
   }
