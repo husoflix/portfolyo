@@ -343,7 +343,7 @@
           </div>
           <div class="col-lg-5">
             <p class="section-sub reveal">Üçü web üzerinde yayında, biri bir araç kiralama işletmesi tarafından özel
-              olarak kullanılıyor, ikisi şu anda geliştirme aşamasında ve biri de ilişkisel veritabanı projesi. Tam
+              olarak kullanılıyor, ikisi şu anda geliştirme aşamasında ve biri de masaüstü veritabanı uygulaması. Tam
               döküm için herhangi bir kaydı açabilirsiniz.</p>
           </div>
         </div>
@@ -368,7 +368,7 @@
                   class="pi-type">Suşi hazırlama oyunu</span><span
                   class="status status--progress">Geliştiriliyor</span></a></li>
             <li><a href="#project-hotel"><span class="pi-num">07</span><span class="pi-name">Hotel Reservation
-                  DB</span><span class="pi-type">İlişkisel veritabanı</span><span
+                  System</span><span class="pi-type">Masaüstü uygulaması</span><span
                   class="status status--repo">Depo</span></a></li>
           </ol>
         </nav>
@@ -857,7 +857,7 @@
             </div>
           </div>
 
-          <!-- 07 — Hotel reservation database -->
+          <!-- 07 — Hotel Reservation Management System -->
           <article class="project project--wide" id="project-hotel" data-project="hotel"
             data-tags="sql sqlite relational github" aria-labelledby="hotel-title">
             <div class="row g-4 g-xl-5 align-items-center">
@@ -866,19 +866,28 @@
                   <div class="project__meta">
                     <span class="project__num">07</span>
                     <span class="status status--repo">Depo</span>
-                    <span class="project__kind">Veritabanı projesi</span>
+                    <span class="project__kind">Masaüstü uygulaması</span>
                   </div>
-                  <h3 class="project__title" id="hotel-title">Hotel Reservation DB<small>İlişkisel Veritabanı &amp;
-                      SQL</small></h3>
-                  <p class="project__desc">SQLite üzerinde otel rezervasyonları için ilişkisel veritabanı: beş ilişkili
-                    tablo, hatalı veriyi engelleyen kısıtlamalar, başlangıç verisi betikleri ve belirli bir tarih
-                    aralığında hangi odaların boş olduğunu bulan gerçek SQL sorguları. Sorguları çalıştıran küçük, menü
-                    tabanlı bir terminal programı içerir.</p>
+                  <h3 class="project__title" id="hotel-title">Hotel Reservation System<small>Otel Rezervasyon Yönetim
+                      Sistemi</small></h3>
+                  <p class="project__desc">Bir ekip arkadaşıyla birlikte Python, PySide6 (Qt6) ve SQLite3 ile
+                    geliştirilen yerel masaüstü uygulaması: beş ilişkili tablo ve bütünlük kısıtlamaları, canlı KPI özet
+                    paneli, misafir/oda/rezervasyon/ödeme yönetimi, tarih çakışmalı müsaitlik sorgusu ve
+                    <code>GROUP BY</code> analiz raporları içerir.</p>
+                  <ul class="feature-list">
+                    <li>Özet paneli (KPI)</li>
+                    <li>Misafir &amp; oda CRUD</li>
+                    <li>Müsaitlik &amp; çakışma kontrolü</li>
+                    <li>Rezervasyon &amp; ödeme takibi</li>
+                    <li>GROUP BY analiz raporları</li>
+                    <li>Yerleşik SQL inceleyici</li>
+                  </ul>
                   <ul class="stack-list" aria-label="Teknolojiler">
+                    <li><span class="chip">Python</span></li>
+                    <li><span class="chip">PySide6 (Qt6)</span></li>
+                    <li><span class="chip">SQLite3</span></li>
                     <li><span class="chip">SQL</span></li>
-                    <li><span class="chip">SQLite</span></li>
                     <li><span class="chip">ER modelleme</span></li>
-                    <li><span class="chip">Python (CLI)</span></li>
                   </ul>
                   <div class="project__actions">
                     <a class="btn-ghost btn-ghost--sm" href="https://github.com/husoflix/hotel-management-system"
@@ -887,90 +896,80 @@
                       </svg><span>GitHub</span></a>
                     <button type="button" class="btn-text" data-open-case="hotel"><svg class="icon" aria-hidden="true">
                         <use href="#i-plus" />
-                      </svg><span>Şema detayları</span></button>
+                      </svg><span>Proje detayları</span></button>
                   </div>
                 </div>
               </div>
               <div class="col-lg-8 order-1 order-lg-2">
                 <button type="button" class="preview pv-hotel" data-open-case="hotel" data-cursor="Aç"
-                  aria-label="Hotel Reservation DB şema detaylarını aç">
-                  <span class="er">
-                    <span class="er-mob-head" aria-hidden="true">
-                      <b>hotel_reservations.db</b>
-                      <span>5 Tablo · İlişkisel Şema</span>
-                    </span>
-                    <svg class="er__links" viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true">
-                      <path d="M24 17 H38" />
-                      <path d="M62 17 H76" />
-                      <path d="M88 31 V40" />
-                      <path d="M50 31 V40" />
-                    </svg>
-                    <span class="er-table er-table--guests" style="--x:2;--y:4"><b>Guests</b><i
-                        class="pk">guest_id</i><i>first_name</i><i>last_name</i><i>email
-                        <u>UQ</u></i><i>phone</i></span>
-                    <span class="er-table er-table--core" style="--x:38;--y:4"><b>Reservations</b><i
-                        class="pk">reservation_id</i><i class="fk">guest_id</i><i class="fk">room_id</i><i>check_in /
-                        out</i><i>num_guests</i><i>status</i></span>
-                    <span class="er-table er-table--rooms" style="--x:76;--y:4"><b>Rooms</b><i
-                        class="pk">room_id</i><i>room_number
-                        <u>UQ</u></i><i class="fk">room_type_id</i><i>floor</i><i>status</i></span>
-                    <span class="er-table er-table--payments" style="--x:38;--y:66"><b>Payments</b><i
-                        class="pk">payment_id</i><i class="fk">reservation_id</i><i>amount</i><i>method</i></span>
-                    <span class="er-table er-table--types" style="--x:76;--y:66"><b>RoomTypes</b><i
-                        class="pk">room_type_id</i><i>type_name</i><i>price_per_night</i><i>max_occupancy</i></span>
-                    <span class="er-mob-rels" aria-hidden="true">
-                      <span><b>1:N</b> Guests → Reservations</span>
-                      <span><b>1:N</b> Rooms → Reservations</span>
-                      <span><b>1:N</b> RoomTypes → Rooms</span>
-                      <span><b>1:N</b> Reservations → Payments</span>
-                    </span>
-                    <span class="er-sql" aria-hidden="true"><span class="er-mob-sqlhead">availability_check.sql ·
-                        Müsaitlik
-                        sorgusu</span><code><span class="k">SELECT</span> r.room_number, rt.type_name
-<span class="k">FROM</span> Rooms r <span class="k">JOIN</span> RoomTypes rt <span class="k">USING</span> (room_type_id)
-<span class="k">WHERE</span> r.status = <span class="s">'Available'</span>
-  <span class="k">AND</span> rt.max_occupancy &gt;= <span class="p">?</span>
-  <span class="k">AND</span> r.room_id <span class="k">NOT IN</span> (
-    <span class="k">SELECT</span> room_id <span class="k">FROM</span> Reservations
-    <span class="k">WHERE</span> status != <span class="s">'Cancelled'</span>
-      <span class="k">AND</span> check_in_date &lt; <span class="p">?</span> <span class="k">AND</span> check_out_date &gt; <span class="p">?</span>);</code></span>
-                    <span class="er-mob-rules" aria-hidden="true">
-                      <span><b>FK</b> ON UPDATE CASCADE · ON DELETE RESTRICT</span>
-                      <span><b>CHECK</b> check_out &gt; check_in · price &gt; 0 · occupancy &ge; 1</span>
+                  aria-label="Hotel Reservation System proje detaylarını aç">
+                  <span class="device device--wide">
+                    <span class="device__bar"><span class="device__dots"><i></i><i></i><i></i></span><span
+                        class="device__url">Hotel Reservation Management System</span></span>
+                    <span class="shot-swap">
+                      <img src="assets/img/projects/hotel-dashboard.jpg" width="1200" height="750" alt=""
+                        loading="lazy" decoding="async">
+                      <img src="assets/img/projects/hotel-reservations.jpg" width="1200" height="750" alt=""
+                        loading="lazy" decoding="async">
                     </span>
                   </span>
+                  <span class="preview__caption">Masaüstü uygulaması (PySide6) · diğer ekran için üzerine gelin</span>
                 </button>
               </div>
             </div>
             <template class="case-template">
-              <p class="case__lead">Bir veritabanı projesi: odak noktası son kullanıcı arayüzü değil, ilişkisel tasarım
-                ve SQL sorgularıdır. Depoda şema, başlangıç verileri, ER diyagramı ve sorguları çalıştıran menü tabanlı
-                küçük bir Python terminal programı yer alır.</p>
-              <h4>Şema</h4>
+              <p class="case__lead">Bir ekip arkadaşıyla birlikte Python, PySide6 (Qt6) ve SQLite3 kullanılarak
+                geliştirilmiş yerel masaüstü otel rezervasyon yönetim uygulaması. Daralıp açılan kenar çubuğu, sıralanabilir
+                tablolar, tam CRUD formları ve parametreli SQL raporlama ekranları sunar.</p>
+              <div class="case__gallery">
+                <figure class="case__shot">
+                  <img src="assets/img/projects/hotel-dashboard.jpg" width="1200" height="750"
+                    alt="Özet Paneli: KPI kartları, hızlı işlemler ve son rezervasyonlar" loading="lazy"
+                    decoding="async">
+                  <figcaption>Özet Paneli (KPI &amp; Son Rezervasyonlar)</figcaption>
+                </figure>
+                <figure class="case__shot">
+                  <img src="assets/img/projects/hotel-reservations.jpg" width="1200" height="750"
+                    alt="Rezervasyon Yönetimi: filtreleme, ödeme özeti ve rezervasyon düzenleyici" loading="lazy"
+                    decoding="async">
+                  <figcaption>Rezervasyon Yönetimi</figcaption>
+                </figure>
+                <figure class="case__shot">
+                  <img src="assets/img/projects/hotel-rooms.jpg" width="1200" height="750"
+                    alt="Odalar ve Müsaitlik Kontrolü: tarih aralığı ve kapasite sorgusu" loading="lazy"
+                    decoding="async">
+                  <figcaption>Odalar &amp; Müsaitlik Kontrolü</figcaption>
+                </figure>
+                <figure class="case__shot">
+                  <img src="assets/img/projects/hotel-reports.jpg" width="1200" height="750"
+                    alt="Raporlar ve Analitik: GROUP BY özet tabloları" loading="lazy" decoding="async">
+                  <figcaption>Raporlar &amp; GROUP BY Analizi</figcaption>
+                </figure>
+              </div>
+              <h4>Neler yapıyor?</h4>
               <ul class="case__list">
-                <li><b>Guests</b> — benzersiz e-posta adresine sahip misafir bilgileri.</li>
-                <li><b>RoomTypes</b> — oda tipi adı, gecelik fiyat ve maksimum kişi kapasitesi.</li>
-                <li><b>Rooms</b> — oda numarası, kat ve durum bilgisi; bir oda tipine bağlıdır.</li>
-                <li><b>Reservations</b> — giriş/çıkış tarihleri, misafir sayısı, toplam tutar ve durum ile misafiri
-                  odaya bağlar.</li>
-                <li><b>Payments</b> — rezervasyon başına bir veya daha fazla ödeme; tutar, tarih ve ödeme yöntemi
-                  içerir.</li>
+                <li><b>Özet paneli (KPI)</b> — kayıtlı misafirler, müsait odalar, aktif rezervasyonlar, tahsil edilen
+                  gelir ve 5 tablolu <code>JOIN</code> son rezervasyon özeti.</li>
+                <li><b>Misafir &amp; oda yönetimi</b> — parametreli arama, tam CRUD formları, oda tipi yönetimi penceresi
+                  ve tip/durum filtreleme.</li>
+                <li><b>Müsaitlik &amp; rezervasyon</b> — tarih çakışması, bakım durumu ve kişi kapasitesi kontrolü; canlı
+                  fiyat hesabı ve isteğe bağlı anında ödeme kaydı.</li>
+                <li><b>Ödeme takibi</b> — çoklu tablo <code>JOIN</code> ödeme listesi, ödeme yöntemi filtresi ve kalan
+                  bakiye önerisi.</li>
+                <li><b>Raporlar &amp; SQL inceleyici</b> — oda tipi, ödeme yöntemi, durum ve misafir bazlı
+                  <code>GROUP BY</code> raporları ile sorguları gösteren yerleşik inceleyici penceresi.</li>
               </ul>
-              <h4>Bütünlük kuralları</h4>
-              <p><code>ON UPDATE CASCADE</code> / <code>ON DELETE RESTRICT</code> ile birincil ve yabancı anahtarlar;
-                ayrıca pozitif fiyat ve tutarlar, en az bir kişilik kapasite, izin verilen durum/ödeme yöntemi değerleri
-                ve çıkış tarihinin girişten sonra olmasını zorunlu kılan <code>CHECK</code> kısıtlamaları.</p>
-              <h4>Sorgular</h4>
-              <ul class="case__list">
-                <li>Rezervasyonları misafir, oda ve oda tipiyle listeleyen çoklu tablo <code>JOIN</code> sorguları ve
-                  ödenen toplamı hesaplayan <code>LEFT JOIN</code> + <code>GROUP BY</code>.</li>
-                <li>Misafir adına göre parametreli <code>LIKE</code> rezervasyon araması.</li>
-                <li>Çakışan ve iptal edilmemiş rezervasyonlara sahip odaları dışlayan, oda kapasitesini gözeten
-                  müsaitlik kontrolü.</li>
-                <li>Misafirler ve rezervasyonlar için parametreli <code>INSERT</code>, <code>UPDATE</code> ve
-                  <code>DELETE</code> ifadeleri.
-                </li>
-              </ul>
+              <h4>Veritabanı şeması &amp; bütünlük kuralları</h4>
+              <p>Beş ilişkili tablo (<code>Guests</code>, <code>RoomTypes</code>, <code>Rooms</code>,
+                <code>Reservations</code>, <code>Payments</code>): <code>ON UPDATE CASCADE</code> /
+                <code>ON DELETE RESTRICT</code> yabancı anahtar kısıtlamaları, benzersiz e-posta ve oda numarası
+                alanları, pozitif fiyat/tutar ve kapasite ile <code>check_out_date &gt; check_in_date</code> zorunluluğu
+                getiren <code>CHECK</code> kuralları.</p>
+              <h4>Nasıl geliştirildi?</h4>
+              <p>Ön yüzde Python ve PySide6 (Qt6) Fusion teması ile özel Nordic Slate QSS arayüzü, veri katmanında
+                parametreli SQLite3 sorguları ve repository mimarisi kullanıldı. Veritabanı kısıtlamaları ile GUI akışı
+                <code>unittest</code> (offscreen Qt testi dahil) ile doğrulandı; ayrıca macOS için <code>.app</code>
+                paketi oluşturuldu.</p>
             </template>
           </article>
         </div>

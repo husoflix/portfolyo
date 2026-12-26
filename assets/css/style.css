@@ -2835,7 +2835,9 @@ button.chip.tech-tag.is-active {
 .pv-fay:hover .shot-swap img:nth-child(2),
 .pv-fay:focus-visible .shot-swap img:nth-child(2),
 .pv-lefke:hover .shot-swap img:nth-child(2),
-.pv-lefke:focus-visible .shot-swap img:nth-child(2) {
+.pv-lefke:focus-visible .shot-swap img:nth-child(2),
+.pv-hotel:hover .shot-swap img:nth-child(2),
+.pv-hotel:focus-visible .shot-swap img:nth-child(2) {
   opacity: 1;
 }
 
@@ -3372,7 +3374,7 @@ button.chip.tech-tag.is-active {
 
 /* 07 — Hotel Reservation DB Preview (ER Diagram + SQL) */
 .pv-hotel {
-  padding-bottom: 1.15rem;
+  padding-bottom: 2.35rem;
 }
 
 .er {
@@ -4571,6 +4573,43 @@ dialog.case::backdrop {
 .case__muted {
   color: var(--text-dim);
   font-size: 0.88rem;
+}
+
+.case__gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-block: 0.15rem;
+}
+
+.case__shot {
+  margin: 0;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: #0D1117;
+  overflow: hidden;
+}
+
+.case__shot img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.case__shot figcaption {
+  padding: 0.48rem 0.68rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 575px) {
+  .case__gallery {
+    grid-template-columns: 1fr;
+  }
 }
 
 .case__stack:empty,
